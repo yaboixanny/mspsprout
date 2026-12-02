@@ -91,7 +91,7 @@ function pageMeta(file) {
 // <title> and meta description, so new pages and blog posts show up on deploy.
 function buildLlms(pages) {
   const sections = [
-    ['Services', ['/seo/', '/ai-seo/', '/google-ads-ppc/', '/bing-ads/', '/chatgpt-ads/', '/facebook-ads/', '/linkedin-ads/', '/linkedin-lead-generation/', '/cold-email-outreach/', '/appointment-setting/', '/msp-lead-generation/', '/demand-generation/', '/content-marketing/', '/google-business-profile/', '/web-design/', '/fractional-cmo/']],
+    ['Services', ['/seo/', '/ai-seo/', '/google-ads-ppc/', '/bing-ads/', '/chatgpt-ads/', '/facebook-ads/', '/linkedin-ads/', '/linkedin-lead-generation/', '/cold-email-outreach/', '/appointment-setting/', '/msp-marketing-services/', '/msp-lead-generation/', '/demand-generation/', '/content-marketing/', '/google-business-profile/', '/web-design/', '/fractional-cmo/']],
     ['Industries we serve', ['/cybersecurity-mssp-marketing/', '/it-services-marketing/', '/saas-software-marketing/', '/telecom-voip-marketing/', '/var-reseller-marketing/']],
     ['Company', ['/', '/about/', '/pricing/', '/results/', '/case-studies/', '/contact/']],
   ];
