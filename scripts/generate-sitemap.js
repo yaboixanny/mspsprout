@@ -106,7 +106,7 @@ function buildLlms(pages) {
 
   let out = '# MSP Sprout\n\n';
   out += '> MSP Sprout is a marketing agency built specifically for managed service providers (MSPs) and IT companies. It runs SEO, AI search visibility, paid ads, web design, and outbound as one connected lead generation system that turns traffic into booked sales calls. It works with only 2-3 new MSPs per month.\n\n';
-  out += `Website: ${SITE_URL}/\nBook a discovery call: https://cal.com/alexanderstefanseo/mspsprout\n\n`;
+  out += `Website: ${SITE_URL}/\nBook a discovery call: https://cal.com/msp-sprout/30min\n\n`;
   for (const [name, list] of sections) {
     const items = list.map(u => byPath.get(u)).filter(Boolean);
     if (items.length) out += `## ${name}\n\n${items.map(line).join('\n')}\n\n`;
