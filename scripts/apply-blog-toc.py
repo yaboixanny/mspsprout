@@ -25,7 +25,7 @@ def slugify(t):
 
 def label(inner):
     inner = re.sub(r'<span class="mistake-num">.*?</span>', '', inner, flags=re.S)
-    return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', inner)).strip()
+    return htmllib.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', inner)).strip())
 
 def process(path, force):
     s = open(path).read()
