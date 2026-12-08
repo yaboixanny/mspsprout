@@ -76,6 +76,11 @@
   .cs-kicker{font-size:14px!important;margin-bottom:10px!important;}
   .cs-tagrow{margin-bottom:18px;}
   .post-body .cs-stats{margin:6px 0 24px;}
+  .cs-shots img{cursor:zoom-in;}
+  .cs-lightbox{position:fixed;inset:0;background:rgba(10,12,24,.92);display:none;align-items:center;justify-content:center;z-index:9999;padding:24px;cursor:zoom-out;}
+  .cs-lightbox.open{display:flex;}
+  .cs-lightbox img{max-width:100%;max-height:100%;width:auto;height:auto;border-radius:8px;}
+  .cs-lightbox button{position:absolute;top:14px;right:18px;background:none;border:0;color:#fff;font-size:34px;line-height:1;cursor:pointer;}
 </style>
 <style>
   :root{
@@ -633,6 +638,15 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   window.addEventListener('resize',update);
   update();
 })();
+</script>
+<div class="cs-lightbox" id="csLightbox" role="dialog" aria-modal="true" aria-label="Enlarged screenshot"><button type="button" aria-label="Close">&times;</button><img alt=""></div>
+<script>
+(function(){var lb=document.getElementById('csLightbox');if(!lb)return;var big=lb.querySelector('img');
+function close(){lb.classList.remove('open');}
+document.querySelectorAll('.cs-shots img').forEach(function(im){im.setAttribute('tabindex','0');im.setAttribute('role','button');
+function open(){big.src=im.currentSrc||im.src;big.alt=im.alt;lb.classList.add('open');}
+im.addEventListener('click',open);im.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});});
+lb.addEventListener('click',close);document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();
 </script>
 </body>
 </html>
