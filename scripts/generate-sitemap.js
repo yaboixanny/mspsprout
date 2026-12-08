@@ -93,7 +93,7 @@ function buildLlms(pages) {
   const sections = [
     ['Services', ['/seo/', '/ai-seo/', '/google-ads-ppc/', '/bing-ads/', '/chatgpt-ads/', '/facebook-ads/', '/linkedin-ads/', '/linkedin-lead-generation/', '/cold-email-outreach/', '/appointment-setting/', '/msp-marketing-services/', '/resources/', '/msp-lead-generation/', '/demand-generation/', '/content-marketing/', '/google-business-profile/', '/web-design/', '/fractional-cmo/']],
     ['Industries we serve', ['/cybersecurity-mssp-marketing/', '/it-services-marketing/', '/saas-software-marketing/', '/telecom-voip-marketing/', '/var-reseller-marketing/']],
-    ['Company', ['/', '/about/', '/pricing/', '/results/', '/case-studies/', '/contact/']],
+    ['Company', ['/', '/about/', '/pricing/', '/results/', '/contact/']],
   ];
   const known = new Set(sections.flatMap(([, list]) => list));
   const byPath = new Map(pages.map(p => [p.urlPath, p]));
