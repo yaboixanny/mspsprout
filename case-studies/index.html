@@ -331,34 +331,6 @@
   .feature-card p{font-size:15px;color:#333;}
   @media (max-width:900px){.feature-grid{grid-template-columns:1fr;}}
 
-  /* ---------- pricing ---------- */
-  .pricing-toggle-row{display:flex;justify-content:center;align-items:center;gap:14px;margin:36px 0 10px;font-weight:600;color:var(--heading-navy);}
-  .switch{position:relative;width:54px;height:28px;background:#ddd;border-radius:20px;cursor:pointer;transition:background .25s;}
-  .switch.on{background:var(--grad-sprout);}
-  .switch::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:left .25s;}
-  .switch.on::after{left:29px;}
-  .toggle-note{text-align:center;color:var(--text-gray);font-size:13px;margin-bottom:40px;}
-
-  .pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;align-items:stretch;}
-  .price-card{
-    background:#fff;border-radius:20px;padding:40px 30px;
-    box-shadow:0 10px 40px rgba(34,53,95,.08);border:2px solid transparent;
-    display:flex;flex-direction:column;
-  }
-  .price-card.featured{border-color:var(--sprout);box-shadow:0 20px 50px rgba(30,158,82,.15);position:relative;}
-  .price-card.featured::before{
-    content:"BEST VALUE";position:absolute;top:-14px;right:24px;background:var(--grad-sprout);
-    color:#fff;font-size:11px;font-weight:700;letter-spacing:1px;padding:6px 14px;border-radius:20px;
-  }
-  .price-card h3{font-size:24px;margin-bottom:6px;}
-  .price-card .price{font-size:42px;font-weight:700;color:#111;margin:14px 0 4px;}
-  .price-card .price span{font-size:14px;font-weight:500;color:#6b6b6b;}
-  .price-card .setup-fee{font-size:13px;color:var(--text-gray);margin-bottom:20px;}
-  .price-card ul{margin:20px 0 30px;flex:1;}
-  .price-card ul li{font-size:14px;padding-left:26px;position:relative;margin-bottom:10px;line-height:1.4;}
-  .price-card ul li::before{content:"✓";position:absolute;left:0;color:var(--sprout);font-weight:700;}
-  .price-card .btn{width:100%;padding:14px;border-radius:50px;}
-  @media (max-width:900px){.pricing-grid{grid-template-columns:1fr;}}
 
   /* ---------- guarantee ---------- */
   .guarantee{background:#fff;border-radius:22px;border:2px dashed var(--sprout-light);padding:50px;display:flex;gap:40px;align-items:center;}
@@ -662,74 +634,6 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   </div>
 </section>
 
-<section class="section-lightblue">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Pricing</h2>
-      <p>We know you&rsquo;re tired of jumping through hoops just to get a straight answer on pricing. At MSP Sprout, we believe in radical transparency, which is why we lay out our pricing upfront &mdash; no surprises, no fine print.</p>
-    </div>
-
-    <div class="pricing-toggle-row">
-      <span>Billed Monthly</span>
-      <div class="switch" id="billingSwitch" role="button" aria-label="Toggle annual billing"></div>
-      <span>Billed Annually <span style="color:var(--sprout-dark);font-weight:700;">(2 months free)</span></span>
-    </div>
-
-    <div class="pricing-grid">
-      <div class="price-card">
-        <h3>Starter</h3>
-        <div class="price"><span class="amt" data-monthly="1999" data-annual="1666">$1,999</span><span> USD / month</span></div>
-        <ul>
-          <li>MSP Lead Generation Website</li>
-          <li>Easy SEO Optimization</li>
-          <li>Drag and Drop Page Builder</li>
-          <li>Self-Managed Website Chat</li>
-          <li>Free Hosting / Free SSL</li>
-          <li>Unlimited Website Visits</li>
-          <li>Website Analytics</li>
-          <li>MSP Marketing Resources Vault</li>
-          <li>Unlimited Support</li>
-          <li>30 Day Money Back Guarantee</li>
-        </ul>
-        <button class="btn btn-outline">Get Started</button>
-      </div>
-
-      <div class="price-card featured">
-        <h3>Essentials</h3>
-        <div class="price"><span class="amt" data-monthly="2999" data-annual="2499">$2,999</span><span> USD / month</span></div>
-        <ul>
-          <li>Everything in Starter, plus:</li>
-          <li>Call Tracking / Recording</li>
-          <li>2-Way SMS Marketing</li>
-          <li>Outbound Dialing</li>
-          <li>Automated Lead Followup</li>
-          <li>Unlimited Workflows</li>
-          <li>Appointment Scheduling</li>
-          <li>Social Media Scheduling</li>
-          <li>Google Review Management</li>
-          <li>Email Newsletters</li>
-          <li>Opportunity Pipeline</li>
-          <li>PSA / RMM Integrations</li>
-        </ul>
-        <button class="btn btn-sprout">Sign Up Now</button>
-      </div>
-
-      <div class="price-card">
-        <h3>Lead Gen</h3>
-        <div class="price"><span class="amt" data-monthly="4799" data-annual="3999">$4,799</span><span> USD / month</span></div>
-        <ul>
-          <li>Everything in Essentials, plus:</li>
-          <li>Live Human Website Appointment Booking Agent</li>
-          <li>Advanced Call Tracking / Recording</li>
-          <li>Custom Marketing Integrations</li>
-          <li>Custom Lead Dashboard</li>
-        </ul>
-        <button class="btn btn-outline">Get Started</button>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="cta-dark">
   <div class="wrap">
     <h3 style="color:var(--sprout-light);font-size:16px;text-transform:uppercase;letter-spacing:1px;margin-bottom:14px;">Imagine &hellip;</h3>
@@ -834,18 +738,6 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
       btn.setAttribute('aria-expanded', isOpen);
     });
   });
-
-  const sw = document.getElementById('billingSwitch');
-  const amts = document.querySelectorAll('.amt');
-  let annual = false;
-  function renderPricing(){
-    amts.forEach(el => {
-      el.textContent = '$' + Number(el.dataset[annual ? 'annual' : 'monthly']).toLocaleString('en-US');
-    });
-    sw.classList.toggle('on', annual);
-  }
-  sw.addEventListener('click', () => { annual = !annual; renderPricing(); });
-  renderPricing();
 </script>
 
 <script>
