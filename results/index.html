@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Results for MSPs | MSP Sprout</title>
-<meta name="description" content="See the lead generation, SEO, and appointment-setting results MSP Sprout has driven for managed service providers nationwide.">
+<title>MSP Case Studies and Results | MSP Sprout</title>
+<meta name="description" content="Real results from MSPs who partner with MSP Sprout: tracked leads, booked calls and clients won through SEO and outreach, with the numbers behind each case study.">
 <link rel="canonical" href="https://mspsprout.com/results/">
 <link rel="icon" href="../assets/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
@@ -380,6 +380,54 @@
   .cta-dark h2{color:#fff;font-size:32px;max-width:800px;margin:0 auto 20px;line-height:1.35;}
   .cta-dark p{color:#e8e8f0;max-width:640px;margin:0 auto 34px;font-size:16px;}
 
+  /* ---------- discovery call banner ---------- */
+  .disc-cta{
+    padding:0;background:linear-gradient(to bottom,#fff 0%,#fff 50%,var(--navy) 50%,var(--navy) 100%);
+    margin-top:30px;
+  }
+  .disc-cta-inner{
+    position:relative;overflow:hidden;
+    background:linear-gradient(115deg,#C4EE7B 0%,#9AD84B 38%,#6DDB8B 72%,#3FBF73 100%);
+    clip-path:polygon(0 70px,100% 0,100% 100%,0 100%);
+    border-radius:0 0 90px 90px;
+    padding:150px 20px 100px;
+  }
+  .disc-cta-inner::before,.disc-cta-inner::after{
+    content:"";position:absolute;pointer-events:none;background:rgba(255,255,255,.14);
+  }
+  .disc-cta-inner::before{width:46%;height:120%;left:18%;top:-10%;clip-path:polygon(30% 0,100% 12%,70% 100%,0 70%);}
+  .disc-cta-inner::after{width:34%;height:90%;right:-4%;top:10%;background:rgba(20,122,63,.12);clip-path:polygon(0 18%,100% 0,85% 100%,20% 82%);}
+  .disc-cta-grid{
+    position:relative;z-index:1;max-width:1170px;margin:0 auto;
+    display:grid;grid-template-columns:1.1fr 1fr;gap:70px;align-items:center;
+  }
+  .disc-eyebrow{font-size:14px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:var(--sprout-dark);margin-bottom:14px;display:block;}
+  .disc-cta h2{font-size:54px;line-height:1.1;margin:0 0 26px;color:var(--navy);}
+  .disc-lead{font-size:19px;color:#1a2a1f;margin-bottom:22px;line-height:1.5;}
+  .disc-lead strong{color:var(--navy);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;}
+  .disc-list{display:flex;flex-direction:column;gap:14px;}
+  .disc-list li{display:flex;align-items:center;gap:12px;font-size:17px;color:#1a2a1f;}
+  .disc-list svg{flex-shrink:0;}
+  .disc-card{
+    background:#fff;border-radius:26px;padding:38px 34px 34px;text-align:center;
+    box-shadow:0 24px 60px rgba(20,40,30,.22);
+  }
+  .disc-script{
+    display:inline-flex;align-items:flex-end;gap:6px;font-family:'Poppins',sans-serif;font-weight:600;
+    font-size:20px;color:var(--heading-navy);margin-bottom:14px;line-height:1.2;
+  }
+  .disc-script svg{margin-bottom:-4px;}
+  .disc-card .btn{width:100%;max-width:420px;padding:20px 28px;font-size:16px;letter-spacing:.8px;text-transform:uppercase;}
+  .disc-note{font-size:14.5px;font-style:italic;color:var(--text-gray);margin:20px 0 0;}
+  @media (max-width:900px){
+    .disc-cta-inner{clip-path:polygon(0 28px,100% 0,100% 100%,0 100%);border-radius:0 0 48px 48px;padding:112px 20px 70px;}
+    .disc-cta-grid{grid-template-columns:1fr;gap:36px;}
+    .disc-cta h2{font-size:38px;}
+    .disc-card{padding:30px 22px 26px;}
+    .disc-card .btn{font-size:14.5px;padding:18px 20px;}
+    .disc-script{font-size:15px;}
+  }
+
   /* ---------- footer ---------- */
   .footer-fail{background:var(--lavender);padding:70px 20px;text-align:center;}
   .footer-fail h2{font-size:26px;margin-bottom:8px;}
@@ -421,6 +469,23 @@
     background-image:var(--grad-sprout);
     -webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block;
   }
+  .cs-feature{background:#fff;border-radius:20px;box-shadow:0 10px 40px rgba(34,53,95,.08);padding:40px;margin:0 0 40px;}
+  .cs-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--sprout-dark);background:var(--sprout-mint-bg);border:1px solid var(--sprout-mint-border);border-radius:50px;padding:6px 14px;margin-bottom:16px;}
+  .cs-feature h3{font-size:28px;line-height:1.3;margin-bottom:6px;}
+  .cs-sub{color:var(--text-gray);font-size:15px;margin-bottom:22px;}
+  .cs-feature p{font-size:16px;line-height:1.7;color:#333;margin-bottom:16px;}
+  .cs-feature ul.cs-list{margin:0 0 20px;padding:0;list-style:none;}
+  .cs-feature ul.cs-list li{position:relative;padding-left:26px;margin-bottom:8px;font-size:16px;line-height:1.55;color:#333;}
+  .cs-feature ul.cs-list li::before{content:"\2192";position:absolute;left:0;color:var(--sprout);font-weight:700;}
+  .cs-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:26px 0;}
+  .cs-stat{background:var(--lavender);border-radius:14px;padding:20px 16px;text-align:center;}
+  .cs-stat strong{display:block;font-size:34px;line-height:1.1;color:var(--sprout-dark);margin-bottom:6px;}
+  .cs-stat span{font-size:13px;color:var(--heading-navy);font-weight:600;line-height:1.4;display:block;}
+  .cs-shots{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:24px 0 8px;}
+  .cs-shots figure{margin:0;}
+  .cs-shots img{width:100%;height:auto;border-radius:12px;border:1px solid var(--border-gray);}
+  .cs-shots figcaption{font-size:13px;color:var(--text-gray);margin-top:8px;line-height:1.5;}
+  @media (max-width:800px){.cs-feature{padding:26px 20px;}.cs-stats{grid-template-columns:1fr 1fr;}.cs-shots{grid-template-columns:1fr;}.cs-feature h3{font-size:23px;}}
 </style>
 <script>
 !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSurveysLoaded onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
@@ -488,7 +553,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <section class="hero">
   <div class="wrap">
     <div class="hero-copy">
-      <h1>Results Built Specifically for MSPs</h1>
+      <h1>MSP Case Studies and Results</h1>
       <p class="hero-sub">Real numbers from real MSP partners&mdash;tracked leads, booked calls, and cost per lead across every channel we run.</p>
       <p>Instead of empty promises &hellip; here are the numbers behind the MSP Sprout system, from sales appointments booked to leads generated across every channel we run.</p>
       <a href="https://cal.com/msp-sprout/30min" target="_blank" rel="noopener" class="btn btn-sprout">See What's Possible<span class="sub">Talk to Our Team</span></a>
@@ -514,12 +579,60 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   </div>
 </section>
 
-<section class="coming-soon">
+<section class="section-cream" id="case-studies">
   <div class="wrap">
-    <div class="badge"><span class="dot"></span> Coming Soon</div>
-    <h2>Real Results, Coming Soon to This Page</h2>
-    <p>We&rsquo;re currently compiling tracked leads, booked calls, and cost-per-lead data from our MSP partners. Check back soon to see the full numbers behind the MSP Sprout system.</p>
-    <a href="https://cal.com/msp-sprout/30min" target="_blank" rel="noopener" class="btn btn-sprout">Talk to Our Team<span class="sub">Get Started Today</span></a>
+    <div class="section-head">
+      <h2>MSP Case Studies</h2>
+      <p style="margin-top:14px;">Real numbers from MSP partners. Every lead, call and booked appointment is tracked back to the channel that produced it, and we publish case studies as each partner completes a full engagement cycle. Curious about the search side? See our <a href="../seo/index.html" style="color:#147A3F;font-weight:600;text-decoration:underline;">MSP SEO services</a>.</p>
+    </div>
+    <div class="cs-feature" id="des-moines-msp">
+      <span class="cs-tag">Early result &middot; September to early December 2026</span>
+      <h3>From a Brand-New Website to a Paying Client Through SEO, in Less Than 3 Months</h3>
+      <p class="cs-sub">An MSP in Des Moines, Iowa (client name withheld)</p>
+      <p>A small win for us, but a meaningful one for an MSP we partnered with in Des Moines, Iowa. We started from scratch:</p>
+      <ul class="cs-list">
+        <li>Built their entire website.</li>
+        <li>Created all the pages and content.</li>
+        <li>Started building local backlinks.</li>
+        <li>Worked on growing their organic search visibility.</li>
+      </ul>
+      <p><strong>Here&rsquo;s where we are since September:</strong></p>
+      <div class="cs-stats">
+        <div class="cs-stat"><strong>104</strong><span>organic clicks from Google Search</span></div>
+        <div class="cs-stat"><strong>36</strong><span>additional clicks from AI search</span></div>
+        <div class="cs-stat"><strong>7</strong><span>booked calls</span></div>
+        <div class="cs-stat"><strong>1</strong><span>new client closed through SEO</span></div>
+      </div>
+      <p>Are these massive traffic numbers? Not yet. But for a brand-new website in a fairly competitive market, we&rsquo;re really happy with the direction things are going.</p>
+      <p>The 36 clicks from AI search are particularly interesting. It&rsquo;s another sign that businesses are changing how they discover service providers.</p>
+      <p>At the end of the day, an MSP doesn&rsquo;t necessarily need thousands of website visitors every month. It needs the right businesses finding them at the right time. We&rsquo;re still early in the journey, but this is exactly the kind of progress we love seeing at MSP Sprout.</p>
+      <div class="cs-shots">
+        <figure><img src="../assets/case-study-des-moines-organic-search.webp" alt="Google Search Console performance chart for the Des Moines MSP's new website, showing 104 clicks and 31.4K impressions from web search between September 7 and December 6, 2026" width="1400" height="805" loading="lazy"><figcaption>Google Search Console, web search, September 7 to December 6, 2026: 104 clicks.</figcaption></figure>
+        <figure><img src="../assets/case-study-des-moines-ai-search.webp" alt="Google Search Console generative AI features report for the same website, showing 36 clicks and 947 impressions between September 7 and December 6, 2026" width="1400" height="671" loading="lazy"><figcaption>Google Search Console, generative AI features, same period: 36 clicks.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="disc-cta" aria-labelledby="disc-cta-title">
+  <div class="disc-cta-inner">
+    <div class="disc-cta-grid">
+      <div>
+        <span class="disc-eyebrow">See what's possible</span>
+        <h2 id="disc-cta-title">Ready to grow your MSP?</h2>
+        <p class="disc-lead">Book your <strong>discovery call</strong> where we will:</p>
+        <ul class="disc-list">
+          <li><svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true"><circle cx="15" cy="15" r="13" stroke="#1F1C35" stroke-width="2"/><path d="M9 15.5l4.2 4.2L21 11.5" stroke="#1F1C35" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Learn about your MSP</li>
+          <li><svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true"><circle cx="15" cy="15" r="13" stroke="#1F1C35" stroke-width="2"/><path d="M9 15.5l4.2 4.2L21 11.5" stroke="#1F1C35" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Review your growth plan and marketing section</li>
+          <li><svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true"><circle cx="15" cy="15" r="13" stroke="#1F1C35" stroke-width="2"/><path d="M9 15.5l4.2 4.2L21 11.5" stroke="#1F1C35" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Identify areas of opportunity</li>
+        </ul>
+      </div>
+      <div class="disc-card">
+        <div class="disc-script"><svg width="34" height="40" viewBox="0 0 34 40" fill="none" aria-hidden="true"><path d="M30 4C14 4 6 12 6 28" stroke="#22355F" stroke-width="2.2" stroke-linecap="round"/><path d="M1.5 22.5L6 30l5.5-7" stroke="#22355F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pick a time that works!</span></div>
+        <a href="https://cal.com/msp-sprout/30min" target="_blank" rel="noopener" class="btn btn-sprout">Schedule a Discovery Call</a>
+        <p class="disc-note">No pitch decks. No pressure. Just a useful conversation.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -530,7 +643,6 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
         <span class="label">Company</span>
         <a href="../index.html">Home</a>
         <a href="../about/index.html">About</a>
-        <a href="../case-studies/index.html">Case Studies</a>
         <a href="index.html">Results</a>
         <a href="../pricing/index.html">Pricing</a>
         <a href="../blog/index.html">Blog</a>
