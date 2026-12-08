@@ -1244,47 +1244,24 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   <div class="wrap">
     <div class="section-head">
       <h2>MSP SEO Pricing</h2>
-      <p>We lay out our pricing upfront, no surprises and no fine print. How much should an MSP pay for SEO? It depends on how competitive your market is and how many service and location pages you need. Our two plans cover most MSPs: Foundations fixes the base, Growth adds content and authority.</p>
+      <p>We lay out our pricing upfront, no surprises and no fine print. MSP SEO is part of one core system with one monthly price, so you are not buying SEO on its own.</p>
     </div>
 
-    <div class="pricing-toggle-row">
-      <span>Billed Monthly</span>
-      <div class="switch" id="billingSwitch" role="button" aria-label="Toggle annual billing"></div>
-      <span>Billed Annually <span style="color:var(--sprout-dark);font-weight:700;">(2 months free)</span></span>
-    </div>
-
-    <div class="pricing-grid-2">
-      <div class="price-card">
-        <h3>Foundations</h3>
-        <div class="price"><span class="amt" data-monthly="1997" data-annual="1664">$1,997</span><span> USD / month</span></div>
+    <div style="max-width:460px;margin:0 auto;">
+      <div class="price-card" style="border-color:var(--sprout);">
+        <h3>Core System</h3>
+        <div class="price">$1,500<span> USD / month</span></div>
         <ul>
-          <li>Technical &amp; Site Audit</li>
-          <li>On-Page &amp; Technical Fixes</li>
-          <li>Google Business Profile Optimization</li>
-          <li>Local Citation Building</li>
-          <li>Rank &amp; Traffic Tracking</li>
-          <li>Monthly Reporting</li>
-          <li>Unlimited Support</li>
-          <li>30 Day Money Back Guarantee</li>
+          <li>Get found: SEO, AI SEO and Google Business Profile</li>
+          <li>Technical audit, buying-intent keyword research, service and location pages, and content</li>
+          <li>Start conversations: LinkedIn outreach</li>
+          <li>Improve monthly: your data hub</li>
+          <li>Month to month</li>
         </ul>
-        <button class="btn btn-outline">Get Started</button>
-      </div>
-
-      <div class="price-card featured">
-        <h3>Growth</h3>
-        <div class="price"><span class="amt" data-monthly="3497" data-annual="2914">$3,497</span><span> USD / month</span></div>
-        <ul>
-          <li>Everything in Foundations, plus:</li>
-          <li>Buyer-Intent Keyword Research</li>
-          <li>Ongoing Content Built to Rank &amp; Convert</li>
-          <li>Local Link Building &amp; Authority Campaigns</li>
-          <li>Expanded Service &amp; Location Pages</li>
-          <li>Priority Optimization Cycles</li>
-        </ul>
-        <button class="btn btn-sprout">Sign Up Now</button>
+        <a href="https://cal.com/msp-sprout/30min" target="_blank" rel="noopener" class="btn btn-sprout">Schedule a Growth Call</a>
       </div>
     </div>
-    <p class="cta-note">Minimum term: we recommend at least a few months so rankings can start moving, with no multi-year lock-in. We only take on 10 new SEO clients per month to keep every account properly staffed.</p>
+    <p class="cta-note">Month to month, no long-term lock-in. SEO takes a few months to start moving, so we judge it on calls and leads, not just rankings.</p>
   </div>
 </section>
 
@@ -1448,17 +1425,6 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     });
   });
 
-  const sw = document.getElementById('billingSwitch');
-  const amts = document.querySelectorAll('.amt');
-  let annual = false;
-  function renderPricing(){
-    amts.forEach(el => {
-      el.textContent = '$' + Number(el.dataset[annual ? 'annual' : 'monthly']).toLocaleString('en-US');
-    });
-    sw.classList.toggle('on', annual);
-  }
-  sw.addEventListener('click', () => { annual = !annual; renderPricing(); });
-  renderPricing();
 </script>
 
 <script>
