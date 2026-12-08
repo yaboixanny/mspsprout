@@ -486,6 +486,14 @@
   .cs-shots img{width:100%;height:auto;border-radius:12px;border:1px solid var(--border-gray);}
   .cs-shots figcaption{font-size:13px;color:var(--text-gray);margin-top:8px;line-height:1.5;}
   @media (max-width:800px){.cs-feature{padding:26px 20px;}.cs-stats{grid-template-columns:1fr 1fr;}.cs-shots{grid-template-columns:1fr;}.cs-feature h3{font-size:23px;}}
+  .cs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:28px;}
+  .cs-card{display:flex;flex-direction:column;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 10px 40px rgba(34,53,95,.08);transition:transform .2s ease,box-shadow .2s ease;}
+  .cs-card:hover{transform:translateY(-3px);box-shadow:0 14px 44px rgba(34,53,95,.14);}
+  .cs-card-img img{width:100%;height:auto;display:block;border-bottom:1px solid var(--border-gray);}
+  .cs-card-body{padding:26px 28px 28px;display:flex;flex-direction:column;gap:10px;flex:1;}
+  .cs-card-body h3{font-size:21px;line-height:1.35;}
+  .cs-card-body p{font-size:15px;line-height:1.6;color:#333;}
+  .cs-more{margin-top:auto;font-weight:700;color:var(--sprout-dark);font-size:15px;}
 </style>
 <script>
 !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSurveysLoaded onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
@@ -583,33 +591,18 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   <div class="wrap">
     <div class="section-head">
       <h2>MSP Case Studies</h2>
-      <p style="margin-top:14px;">Real numbers from MSP partners. Every lead, call and booked appointment is tracked back to the channel that produced it, and we publish case studies as each partner completes a full engagement cycle. Curious about the search side? See our <a href="../seo/index.html" style="color:#147A3F;font-weight:600;text-decoration:underline;">MSP SEO services</a>.</p>
+      <p style="margin-top:14px;">Real numbers from MSP partners. Every lead, call and booked appointment is tracked back to the channel that produced it. Each case study below is its own post, and we add more as partners complete a full engagement cycle. Curious about the search side? See our <a href="../seo/index.html" style="color:#147A3F;font-weight:600;text-decoration:underline;">MSP SEO services</a>.</p>
     </div>
-    <div class="cs-feature" id="des-moines-msp">
-      <span class="cs-tag">Early result &middot; September to early December 2026</span>
-      <h3>From a Brand-New Website to a Paying Client Through SEO, in Less Than 3 Months</h3>
-      <p class="cs-sub">An MSP in Des Moines, Iowa (client name withheld)</p>
-      <p>A small win for us, but a meaningful one for an MSP we partnered with in Des Moines, Iowa. We started from scratch:</p>
-      <ul class="cs-list">
-        <li>Built their entire website.</li>
-        <li>Created all the pages and content.</li>
-        <li>Started building local backlinks.</li>
-        <li>Worked on growing their organic search visibility.</li>
-      </ul>
-      <p><strong>Here&rsquo;s where we are since September:</strong></p>
-      <div class="cs-stats">
-        <div class="cs-stat"><strong>104</strong><span>organic clicks from Google Search</span></div>
-        <div class="cs-stat"><strong>36</strong><span>additional clicks from AI search</span></div>
-        <div class="cs-stat"><strong>7</strong><span>booked calls</span></div>
-        <div class="cs-stat"><strong>1</strong><span>new client closed through SEO</span></div>
-      </div>
-      <p>Are these massive traffic numbers? Not yet. But for a brand-new website in a fairly competitive market, we&rsquo;re really happy with the direction things are going.</p>
-      <p>The 36 clicks from AI search are particularly interesting. It&rsquo;s another sign that businesses are changing how they discover service providers.</p>
-      <p>At the end of the day, an MSP doesn&rsquo;t necessarily need thousands of website visitors every month. It needs the right businesses finding them at the right time. We&rsquo;re still early in the journey, but this is exactly the kind of progress we love seeing at MSP Sprout.</p>
-      <div class="cs-shots">
-        <figure><img src="../assets/case-study-des-moines-organic-search.webp" alt="Google Search Console performance chart for the Des Moines MSP's new website, showing 104 clicks and 31.4K impressions from web search between September 7 and December 6, 2026" width="1400" height="805" loading="lazy"><figcaption>Google Search Console, web search, September 7 to December 6, 2026: 104 clicks.</figcaption></figure>
-        <figure><img src="../assets/case-study-des-moines-ai-search.webp" alt="Google Search Console generative AI features report for the same website, showing 36 clicks and 947 impressions between September 7 and December 6, 2026" width="1400" height="671" loading="lazy"><figcaption>Google Search Console, generative AI features, same period: 36 clicks.</figcaption></figure>
-      </div>
+    <div class="cs-grid">
+      <a class="cs-card" href="brand-new-website-to-paying-client-seo/index.html">
+        <div class="cs-card-img"><img src="../assets/case-study-des-moines-organic-search.webp" alt="Google Search Console chart showing 104 organic clicks for a brand-new MSP website in Des Moines, Iowa" width="1400" height="805" loading="lazy"></div>
+        <div class="cs-card-body">
+          <span class="cs-tag">Early result &middot; Des Moines, Iowa MSP</span>
+          <h3>From a Brand-New Website to a Paying Client Through SEO, in Less Than 3 Months</h3>
+          <p>A new site built from scratch: 104 organic clicks, 36 AI search clicks, 7 booked calls and 1 new client closed through SEO since September.</p>
+          <span class="cs-more">Read the case study &rarr;</span>
+        </div>
+      </a>
     </div>
   </div>
 </section>
