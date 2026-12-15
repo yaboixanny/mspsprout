@@ -306,6 +306,26 @@
   .agitation .a-support strong{font-weight:700;color:var(--heading-navy);}
   @media (max-width:700px){.agitation{padding:70px 20px;}.agitation .a-quote{font-size:25px;}.agitation .a-mark{font-size:70px;top:-28px;}}
 
+
+  .founder-grid{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:64px;align-items:center;max-width:1000px;margin:0 auto;}
+  .founder-grid .agitation-inner{max-width:none;margin:0;}
+  .founder-photo{margin:0;}
+  .founder-photo img{width:100%;height:auto;display:block;border-radius:16px;box-shadow:0 20px 50px rgba(34,53,95,.16);}
+  .founder-photo figcaption{margin-top:14px;text-align:center;font-weight:700;color:var(--heading-navy);font-size:17px;}
+  @media (max-width:860px){.founder-grid{grid-template-columns:1fr;gap:44px;}.founder-photo{max-width:340px;margin:0 auto;}}
+  .home-results{background:#fff;}
+  .cs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:28px;max-width:1000px;margin:0 auto;}
+  .cs-card{display:flex;flex-direction:column;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 10px 40px rgba(34,53,95,.08);transition:transform .2s ease,box-shadow .2s ease;}
+  .cs-card:hover{transform:translateY(-3px);box-shadow:0 14px 44px rgba(34,53,95,.14);}
+  .cs-card-img img{width:100%;height:auto;display:block;border-bottom:1px solid var(--border-gray);}
+  .cs-card-body{padding:26px 28px 28px;display:flex;flex-direction:column;gap:10px;flex:1;}
+  .cs-card-body h3{font-size:21px;line-height:1.35;}
+  .cs-card-body p{font-size:15px;line-height:1.6;color:#333;}
+  .cs-tag{display:inline-block;align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--sprout-dark);background:var(--sprout-mint-bg);border:1px solid var(--sprout-mint-border);border-radius:50px;padding:6px 14px;}
+  .cs-more{margin-top:auto;font-weight:700;color:var(--sprout-dark);font-size:15px;}
+  .results-all{text-align:center;margin-top:34px;}
+  .results-all a{font-weight:700;color:var(--sprout-dark);text-decoration:underline;}
+
   /* ---------- sections generic ---------- */
   section{padding:80px 20px;}
   .section-lavender{background:var(--lavender);}
@@ -663,6 +683,11 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 
 <section class="agitation">
   <div class="wrap">
+    <div class="founder-grid">
+      <figure class="founder-photo">
+        <img src="assets/alex-founder.webp" alt="Alex, founder of MSP Sprout, in a hoodie" width="900" height="1200" loading="lazy">
+        <figcaption>Meet Alex, the founder of MSP Sprout.</figcaption>
+      </figure>
     <div class="agitation-inner">
       <span class="a-mark" aria-hidden="true">&ldquo;</span>
       <p class="a-quote">Most MSPs aren&rsquo;t losing deals to a better competitor. They&rsquo;re losing deals to <strong>whoever showed up first.</strong></p>
@@ -671,6 +696,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
         <p>Meanwhile the MSP with a worse stack but a real marketing engine closes the deal that should&rsquo;ve been yours, simply because they were <strong>the first name a nervous business owner found.</strong></p>
         <p>Growth by referral isn&rsquo;t a strategy. <strong>It&rsquo;s hoping someone else does your marketing for you.</strong></p>
       </div>
+    </div>
     </div>
   </div>
 </section>
@@ -724,6 +750,27 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
         <a class="s-link" href="linkedin-lead-generation/index.html">Explore LinkedIn &rarr;</a>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="home-results" id="results">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Our Results for MSPs</h2>
+      <p>A brand-new MSP website in Des Moines, Iowa went from no search presence to a paying client through SEO in under three months. More case studies are added as partners complete a full engagement cycle.</p>
+    </div>
+    <div class="cs-grid">
+      <a class="cs-card" href="results/brand-new-website-to-paying-client-seo/index.html">
+        <div class="cs-card-img"><img src="assets/case-study-des-moines-organic-search.webp" alt="Google Search Console chart showing 104 organic clicks for a brand-new MSP website in Des Moines, Iowa" width="1400" height="805" loading="lazy"></div>
+        <div class="cs-card-body">
+          <span class="cs-tag">Early result &middot; Des Moines, Iowa MSP</span>
+          <h3>From a Brand-New Website to a Paying Client Through SEO, in Less Than 3 Months</h3>
+          <p>A new site built from scratch: 104 organic clicks, 36 AI search clicks, 7 booked calls and 1 new client closed through SEO since September.</p>
+          <span class="cs-more">Read the case study &rarr;</span>
+        </div>
+      </a>
+    </div>
+    <p class="results-all"><a href="results/index.html">See all MSP case studies &rarr;</a></p>
   </div>
 </section>
 
