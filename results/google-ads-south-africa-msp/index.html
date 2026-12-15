@@ -176,6 +176,10 @@
   nav.main-nav li.cta-item a{
     background:var(--grad-pink-yellow);
     color:#fff;border-radius:50px;padding:10px 28px;font-weight:600;
+    transition:transform .2s ease,box-shadow .2s ease;
+  }
+  nav.main-nav li.cta-item a:hover,nav.main-nav li.cta-item a:focus-visible{
+    background:var(--grad-sprout);color:#fff;transform:translateY(-1px);box-shadow:0 8px 20px rgba(20,122,63,.35);
   }
   .menu-toggle{display:none;background:none;border:none;color:#fff;font-size:26px;cursor:pointer;transition:opacity .2s ease;}
   .menu-toggle.hidden{opacity:0;pointer-events:none;}
